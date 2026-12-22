@@ -10,6 +10,8 @@ Die App zeigt Spieltage, Ergebnisse und Tabellen für die 1. und 2. Bundesliga, 
 
 Ergebnisse und Tabellen kommen von [OpenLigaDB](https://www.openligadb.de/). Die Daten stammen aus der Community und können verzögert oder unvollständig sein.
 
+Vereinswappen werden über die von OpenLigaDB hinterlegten Bild-URLs geladen. OpenLigaDB erteilt dafür keine Bild- oder Markenrechte. Diese verbleiben bei den jeweiligen Vereinen. Wenn kein Wappen verfügbar ist, zeigt die App Vereinsinitialen.
+
 ## Hinweis
 
 Private Fan-App ohne offizielle Verbindung zu Dynamo Dresden, Ultras Dynamo, den Wettbewerben oder den Vereinen. Das Bildmotiv „Böser Ball“ ist den Ultras Dynamo zugeordnet.
